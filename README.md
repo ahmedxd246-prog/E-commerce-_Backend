@@ -13,8 +13,8 @@ It is designed with clean architecture principles to ensure maintainability, sca
 ⚠️ Error Handling & Validation
 📊 Scalable API Structure
 🛠️ Tech Stack
-Backend: Node.js / Express (or your actual stack عدلها)
-Database: MongoDB / MySQL (عدل حسب مشروعك)
+Backend: Node.js / Express 
+Database: MongoDB / MySQL
 Authentication: JWT
 API Style: RESTful API
 📂 Project Structure
@@ -30,7 +30,7 @@ src/
 ⚙️ Getting Started
 1. Clone the repository
 Bash
-git clone https://github.com/MahmoudSabryy/E-Commerce-App-Backend.git
+git clone https://github.com/ahmedxd246-prog/E-commerce-_Backend
 cd E-Commerce-App-Backend
 2. Install dependencies
 Bash
